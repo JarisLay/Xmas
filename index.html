@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas &amp; Happy New Year 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <canvas id="snowCanvas"></canvas>
+
+  <audio id="bgMusic" loop autoplay playsinline preload="auto" data-track-label="Santa Tell Me">
+    <source src="Ariana Grande - Santa Tell Me (Lyrics).mp3" type="audio/mpeg" />
+  </audio>
+
+  <button class="music-pill" id="musicToggle" aria-label="Toggle music">
+    <div class="eq-bars" id="eqBars">
+      <span></span><span></span><span></span>
+    </div>
+    <span class="music-label" id="musicLabel">Play: Santa Tell Me</span>
+  </button>
+
+  <main class="scene">
+    <section class="intro-box" id="introBox">
+      <span class="badge">Season's Greetings • 2026</span>
+      <h1 class="hero-title">
+        A Holiday Blessing <br />
+        <em>Just For You</em>
+      </h1>
+      <p class="subtitle">
+        Tap below to open your Christmas &amp; New Year greeting card, or switch to Single Mode.
+      </p>
+
+      <div class="action-row">
+        <button class="open-btn" id="openCardBtn">
+          Open Greeting
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <a class="single-btn" href="single.html" id="singleModeBtn">
+          Single Mode
+        </a>
+      </div>
+    </section>
+
+    <article class="card hidden" id="greetingCard">
+      <div class="card-header">
+        <span class="chip">Christmas &amp; New Year</span>
+        <button class="close-icon" id="closeCardBtn" title="Close card" aria-label="Close card">
+          &times;
+        </button>
+      </div>
+
+      <h1 class="card-title">Merry Christmas</h1>
+
+      <div class="card-body">
+        <p class="message">
+          May all of you have the most <strong>wonderful and blessed Christmas</strong> of your life.
+          May your home be filled with warmth, genuine laughter, peace, and overflowing love.
+        </p>
+
+        <p class="message">
+          May the <strong>Lord bless you abundantly</strong> for all the wonderful things,
+          kindness, and hard work you have done throughout the year. May His grace always
+          guide and protect you and your family.
+        </p>
+
+        <div class="new-year-banner">
+          <span class="ny-sub">Wishing everyone a bright &amp; prosperous</span>
+          <h2 class="ny-title">Happy New Year 2027</h2>
+        </div>
+
+        <p class="share-note">
+          If this message brought a smile to your heart, feel free to send this link to your loved ones to spread the warmth and blessings of the season.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

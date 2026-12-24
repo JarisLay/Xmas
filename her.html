@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry, Merry Christmas • For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="her-theme">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <canvas id="snowCanvas"></canvas>
+
+  <!-- Music Player (pwede mong palitan ang src sa MP3 na gusto mo) -->
+  <audio id="bgMusic" loop autoplay playsinline preload="auto" data-track-label="Santa Tell Me">
+    <source src="Ariana%20Grande%20-%20Santa%20Tell%20Me%20%28Lyrics%29.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button class="music-pill" id="musicToggle" aria-label="Toggle music">
+    <div class="eq-bars" id="eqBars">
+      <span></span><span></span><span></span>
+    </div>
+    <span class="music-label" id="musicLabel">Tap to Play: Santa Tell Me</span>
+  </button>
+
+  <main class="scene">
+    <article class="card her-card" id="singleCard">
+      <div class="card-header">
+        <span class="chip">Holiday Note • December 2026</span>
+        <a class="back-link" href="index.html">Back to Main</a>
+      </div>
+
+      <h1 class="card-title">Merry, Merry Christmas</h1>
+
+      <div class="card-body">
+        <p class="message">
+          To be completely honest, <strong>I don't even know your name yet</strong>—and I
+          figured honesty is the best way to start. Still, I made this little website as a
+          simple way to express myself and greet you a <strong>merry, merry Christmas</strong>.
+        </p>
+
+        <p class="message">
+          Even from afar, there's something effortlessly captivating about you—your grace,
+          your warmth, and the quiet charm that makes people notice without you even trying.
+          I hope this season treats you just as kindly as the energy you bring.
+        </p>
+
+        <div class="new-year-banner">
+          <span class="ny-sub">May your days ahead stay bright and full of peace</span>
+          <h2 class="ny-title">Happy New Year 2027</h2>
+        </div>
+
+        <p class="share-note">
+          No pressure at all—just a small holiday gesture from someone who genuinely hopes you
+          have the happiest Christmas.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, Kath Caido • Matcha Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="kath-theme">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <canvas id="snowCanvas"></canvas>
+
+  <!-- Music Player (pwede mong palitan ang src sa paborito niyang holiday track) -->
+  <audio id="bgMusic" loop autoplay playsinline preload="auto" data-track-label="Santa Tell Me">
+    <source src="Ariana%20Grande%20-%20Santa%20Tell%20Me%20%28Lyrics%29.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button class="music-pill" id="musicToggle" aria-label="Toggle music">
+    <div class="eq-bars" id="eqBars">
+      <span></span><span></span><span></span>
+    </div>
+    <span class="music-label" id="musicLabel">Tap to Play: Santa Tell Me</span>
+  </button>
+
+  <main class="scene">
+    <article class="card kath-card" id="singleCard">
+      <div class="card-header">
+        <span class="chip">For Kath Caido • Matcha &amp; Warmth</span>
+        <a class="back-link" href="index.html">Back to Main</a>
+      </div>
+
+      <h1 class="card-title">Merry Christmas, Kath</h1>
+
+      <div class="card-body">
+        <p class="message">
+          Just like a warm cup of <strong>ceremonial matcha</strong> on a quiet December night,
+          having you as a friend brings a calm, grounding kind of comfort that's hard to find.
+          I made this little corner of the web just to hold my love and gratitude for you.
+        </p>
+
+        <p class="message">
+          Thank you for the genuine laughs, the late-night talks, and the gentle sweetness
+          you carry wherever you go. May this Christmas wrap you in peace, soft mornings,
+          and every good thing your heart has been quietly praying for.
+        </p>
+
+        <div class="new-year-banner">
+          <span class="ny-sub">With all my love for the days ahead</span>
+          <h2 class="ny-title">Happy New Year 2027, Kath Caido</h2>
+        </div>
+
+        <p class="share-note">
+          Here's to more iced matcha runs, shared stories, and a year that loves you back
+          as deeply as you care for everyone else.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

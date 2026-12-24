@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, I Miss You • Single Mode</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="single-theme">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <canvas id="snowCanvas"></canvas>
+
+  <audio id="bgMusic" loop autoplay playsinline preload="auto" data-track-label="Merry Christmas, I Miss You">
+    <source src="Alex Crichton - Merry Christmas, i miss you (Lyrics).mp3" type="audio/mpeg" />
+  </audio>
+
+  <button class="music-pill" id="musicToggle" aria-label="Toggle music">
+    <div class="eq-bars" id="eqBars">
+      <span></span><span></span><span></span>
+    </div>
+    <span class="music-label" id="musicLabel">Play: Merry Christmas, I Miss You</span>
+  </button>
+
+  <main class="scene">
+    <article class="card single-card" id="singleCard">
+      <div class="card-header">
+        <span class="chip">Single Edition • December 2026</span>
+        <a class="back-link" href="index.html">Back to Main</a>
+      </div>
+
+      <h1 class="card-title">Merry Christmas, I Miss You</h1>
+
+      <div class="card-body">
+        <p class="message">
+          Medyo tahimik ang Pasko kapag single ka—lalo na kapag naaalala mo yung mga
+          dati mong kasama sa malamig na simoy ng Disyembre.
+        </p>
+
+        <p class="message">
+          Wala na, pre—may mahal na siyang iba. Masakit tanggapin, pero hindi ibig sabihin
+          na hindi ka na puwedeng maging buo. Kahit wala na siya sa eksena,
+          <strong>Merry Christmas pa rin</strong> sa'yo at sa lahat ng pusong natutong bumitaw.
+        </p>
+
+        <div class="new-year-banner">
+          <span class="ny-sub">Hindi man siya ang kasama sa countdown</span>
+          <h2 class="ny-title">Bagong Taon, Bagong Pahinga 2027</h2>
+        </div>
+
+        <p class="share-note">
+          Kung tinamaan ka kahit konti, ipasa mo ang link na ito sa tropa mong single din ngayong Pasko para may karamay.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
